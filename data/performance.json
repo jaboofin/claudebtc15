@@ -1,0 +1,20 @@
+{
+  "cycle": 8,
+  "btc_price": 66924.6775,
+  "total_trades": 6,
+  "completed": 4,
+  "pending": 2,
+  "wins": 2,
+  "losses": 2,
+  "win_rate": 50.0,
+  "total_pnl": 0.19440000000000035,
+  "total_wagered": 12.54,
+  "can_trade": true,
+  "reason": "OK",
+  "capital": 41.9244,
+  "daily_trades": 4,
+  "daily_pnl": 0.19440000000000035,
+  "consecutive_losses": 1,
+  "in_cooldown": false,
+  "_saved_at": "2026-02-19T02:29:58Z"
+}
